@@ -1,9 +1,8 @@
-
+import GameObject from "../engine/gameobject.js";
 
 class Button extends GameObject{
     constructor(x, y, w, h, col, text){
         super(x, y);
-        this.addComponent(new Renderer(w, h));
         this.width = w;
         this.height = h;
         this.color = col;
@@ -16,7 +15,7 @@ class Button extends GameObject{
         ctx.fillRect(cam.x+this.x, cam.y+this.y, this.width, this.height);
         ctx.font = "20px Arial"
         ctx.textAlign = "center";
-        ctx.fillStyle = "Yellow";
+        ctx.fillStyle = "black";
         let metrics = ctx.measureText(this.text);
         let fontHeight = metrics.fontBoundingBoxAscent + metrics.fontBoundingBoxDescent;
         ctx.textBaseline="bottom";

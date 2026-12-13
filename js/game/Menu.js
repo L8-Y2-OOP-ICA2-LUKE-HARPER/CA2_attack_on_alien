@@ -4,7 +4,7 @@ import Button from "./Button.js"
 class Menu extends Game{
     constructor (canvasId){
         super(canvasId);
-        let start = new Button(this.canvas.width/2-50,100,100,30,"Start");
+        let start = new Button(this.canvas.width/2-50,100,100,30,"yellow", "start");
         this.addGameObject(start);
         this.camera.target = start;
     }
