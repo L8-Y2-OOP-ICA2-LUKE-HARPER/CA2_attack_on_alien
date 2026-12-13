@@ -8,7 +8,7 @@ class Player extends GameObject{
         super(x,y);
         this.renderer = new Renderer('blue', 35,50, img);
         this.addComponent(this.renderer);
-        this.addComponent(new Physics({x:0, y:0}, {x:0, y:0}));
+        this.addComponent(new Physics({x:0,y:0},{x:0,y:0},{x:0,y:300}));
         this.addComponent(new Input());
 
         this.tag = "player";
@@ -54,6 +54,7 @@ class Player extends GameObject{
             this.updateJump(deltaTime);
         }
         super.update(deltaTime)
+        console.log(this.x, this.y);
 
         let ground = this.game.gameObjects.filter((obj) => obj.tag == 'platform');
         for(const g of ground) {

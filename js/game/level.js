@@ -7,7 +7,7 @@ class level extends Game{
     constructor(canvasId) {
         super(canvasId);
 
-        this.player=new Player(10,500,Images.player, 1000)
+        this.player = new Player(10,740,Images.player,1000);
 
 
         let ground = [

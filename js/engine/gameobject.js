@@ -22,5 +22,8 @@ class GameObject{
             component.draw(ctx);
         }
     }
+    getComponent(componentClass){
+        return this.components.find((component) =>component instanceof componentClass)
+    }
 }
 export default GameObject;

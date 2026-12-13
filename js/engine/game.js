@@ -23,6 +23,7 @@ class Game {
 
         this.isPaused = false;
     }
+
     resizeCanvas(){
         this.canvas.width = window.innerWidth - 50;
         this.canvas.height = window.innerHeight - 50;
@@ -32,8 +33,12 @@ class Game {
         requestAnimationFrame((timestamp) => this.gameLoop(timestamp));
     }
     gameLoop(currentFrameTime){
-        this.deltaTime = (currentFrameTime - this.lastFrameTime)/1000;
-        this.lastFrameTime=currentFrameTime;
+        if(this.lastFrameTime != 0)
+        {
+            this.deltaTime = (currentFrameTime - this.lastFrameTime) / 1000;
+        }
+
+        this.lastFrameTime = currentFrameTime;
 
         this.update();
         this.camera.update(this.deltaTime);
@@ -64,5 +69,12 @@ class Game {
         gameObject.game = this;
         this.gameObjects.push(gameObject);
     }
+    hide(event) {
+        this.pause = !this.pause;
+        if (!this.pause) {
+            this.lastFrameTime = performance.now();
+        }
+    }
+
 }
 export default Game;
