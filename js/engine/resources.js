@@ -1,0 +1,15 @@
+const Images = {
+    tiles1: new Image(),
+    tiles2: new Image(),
+    collectible: new Image(),
+    enemey: new Image(),
+    player: new Image(),
+
+};
+
+Images.player.src = './resources/images/player//idle/alienidle1.png';
+Images.tiles1.src = './resources/images/tiles/tile1.png';
+Images.tiles2.src = './resources/images/tiles/tile2.png';
+Images.collectible.src = './resources/images/collectible/alienEgg.png';
+
+export {Images};
