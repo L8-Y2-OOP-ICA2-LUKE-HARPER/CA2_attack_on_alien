@@ -1,5 +1,6 @@
 import Game from "../engine/game.js";
 import {Images} from "../engine/resources.js";
+import Platform from "./platform.js"
 
 class level extends Game{
     constructor(canvasId) {
@@ -8,7 +9,7 @@ class level extends Game{
 
         let ground = [
 
-            new Platform(0,0,2000,32,images.tiles1),
+            new Platform(0,0,2000,32,Images.tiles1),
 
         ];
 
