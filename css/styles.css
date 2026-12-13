@@ -1,5 +1,6 @@
 body{
-    background-image: url(../resources/images/background_star-small.png);
+    background-image: url(../resources/images/background_star.png);
     background-position: center;
     background-attachment: fixed;
+    background-size: 200px;
 }
