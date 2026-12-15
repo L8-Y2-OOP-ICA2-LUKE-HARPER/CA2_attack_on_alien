@@ -5,6 +5,7 @@ const Images = {
     enemey: new Image(),
     player: new Image(),
     ship1: new Image(),
+    jumpPad: new Image(),
 
 };
 
@@ -13,5 +14,6 @@ Images.tiles1.src = './resources/images/tiles/tile1.png';
 Images.tiles2.src = './resources/images/tiles/tile2.png';
 Images.collectible.src = './resources/images/collectible/alienEgg.png';
 Images.ship1.src = './resources/images/ship1.png';
+Images.jumpPad.src= './resources/images/jumpPad/jumpPad1.png'
 
 export {Images};

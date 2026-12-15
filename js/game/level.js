@@ -3,12 +3,14 @@ import {Images} from "../engine/resources.js";
 import Platform from "./platform.js"
 import Player from "./player.js";
 import WinCollision from "./winCollision.js";
+import JumpPad from "./jumpPad.js";
 
 class level extends Game{
     constructor(canvasId) {
         super(canvasId);
 
         this.player = new Player(10,740,Images.player,1000);
+        this.addGameObject(new JumpPad(300,750,50,50, Images.jumpPad));
 
         this.addGameObject(new WinCollision(400, 700, 100, 100, Images.ship1));
         let ground = [
