@@ -4,6 +4,7 @@ const Images = {
     collectible: new Image(),
     enemey: new Image(),
     player: new Image(),
+    ship1: new Image(),
 
 };
 
@@ -11,5 +12,6 @@ Images.player.src = './resources/images/player//idle/alienidle1.png';
 Images.tiles1.src = './resources/images/tiles/tile1.png';
 Images.tiles2.src = './resources/images/tiles/tile2.png';
 Images.collectible.src = './resources/images/collectible/alienEgg.png';
+Images.ship1.src = './resources/images/ship1.png';
 
 export {Images};

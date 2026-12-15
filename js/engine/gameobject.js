@@ -25,5 +25,9 @@ class GameObject{
     getComponent(componentClass){
         return this.components.find((component) =>component instanceof componentClass)
     }
+    getByTag(tag)
+    {
+        return this.game.gameObjects.filter(obj => obj.tag == tag);
+    }
 }
 export default GameObject;

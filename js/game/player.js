@@ -19,6 +19,7 @@ class Player extends GameObject{
         this.jumpForce = 300;
         this.jumpTime = 1;
         this.jumpTimer = 0;
+        this.lastSpot = {x:x, y:y};
 
     }
 
@@ -54,7 +55,7 @@ class Player extends GameObject{
             this.updateJump(deltaTime);
         }
         super.update(deltaTime)
-        console.log(this.x, this.y);
+
 
         let ground = this.game.gameObjects.filter((obj) => obj.tag == 'platform');
         for(const g of ground) {
@@ -90,9 +91,13 @@ class Player extends GameObject{
             this.isJumping = false;
         }
     }
+    respawn(){
+        this.x = this.lastSpot.x;
+        this.y = this.lastSpot.y;
+    }
 
 
 }
 
 
-export default Player
+export default Player;
