@@ -22,7 +22,7 @@ class JumpPad extends Gameobject{
         if(plyr && phy.isColliding(plyr.getComponent(Physics))){
             plyr.isJumping = true;
             plyr.jumpTimer = plyr.jumpTime;
-            plyr.getComponent(Physics).velocity.y = -600;
+            plyr.getComponent(Physics).velocity.y = -400;
             plyr.isOnPlatform = false;
             console.log("Collision detected");
 

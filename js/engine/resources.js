@@ -15,5 +15,6 @@ Images.tiles2.src = './resources/images/tiles/tile2.png';
 Images.collectible.src = './resources/images/collectible/alienEgg.png';
 Images.ship1.src = './resources/images/ship1.png';
 Images.jumpPad.src= './resources/images/jumpPad/jumpPad1.png'
+Images.enemey.src = './resources/images/enemey/idle/Astroidle1.png'
 
 export {Images};

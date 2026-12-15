@@ -1,10 +1,13 @@
 import GameObject from "../engine/gameobject.js";
+import Renderer from "../engine/renderer.js"
+
 
 import Level from "./level.js";
 
 class Button extends GameObject{
     constructor(x, y, w, h, col, text){
         super(x, y);
+        this.addComponent(new Renderer(w, h));
         this.width = w;
         this.height = h;
         this.color = col;
