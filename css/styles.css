@@ -1,4 +1,5 @@
 body{
+    /*assigns the star background as my background and adjusting its size*/
     background-image: url(../resources/images/background_star.png);
     background-position: center;
     background-attachment: fixed;
